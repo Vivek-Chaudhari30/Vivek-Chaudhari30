@@ -42,9 +42,9 @@ repo = "GRPO-Zero"
 description = "From-scratch GRPO (RLVR) post-training of Qwen2.5 on GSM8K: hand-written rollout, group-relative advantages, clipped objective, KL to a LoRA-disabled reference, 53 unit tests. Results: TODO (baseline → trained pass@1)."
 
 [[featured]]
-repo = "my_majoor"
+repo = "majoor"
 name = "Majoor"
-description = "Voice-first macOS menu-bar assistant, written in Swift."
+description = "Free, open-source notch app for macOS: file shelf, teleprompter, Claude Code / Codex approvals and push-to-talk voice. Swift."
 
 [[featured]]
 repo = "Paged_Serve"
