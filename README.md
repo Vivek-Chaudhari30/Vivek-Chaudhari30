@@ -19,7 +19,7 @@ Looking for Summer 2027 internships in ML / LLM engineering (Bay Area or remote)
 ## Open source
 
 <!-- OPEN-SOURCE:START -->
-<a href="https://github.com/search?type=pullrequests&q=author%3AVivek-Chaudhari30+is%3Apr+is%3Apublic+-user%3AVivek-Chaudhari30"><img src="assets/open-source-stars.svg" alt="38.4k combined stars across 2 open-source projects with 3 merged pull requests" width="100%"></a>
+<a href="https://github.com/search?type=pullrequests&q=author%3AVivek-Chaudhari30+is%3Apr+is%3Apublic+-user%3AVivek-Chaudhari30"><img src="assets/open-source-stars.svg" alt="38.5k combined stars across 2 open-source projects with 3 merged pull requests" width="100%"></a>
 
 | Project | Contribution | Status |
 |---|---|---|
